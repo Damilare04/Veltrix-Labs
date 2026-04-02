@@ -1,0 +1,186 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: hsl(0, 0%, 0%);
+    color: white;
+    display: flex;
+    justify-content: center;
+    background-image: url("./Assets/Images/Veltrix logo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#overlay {
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 999;
+    transition: opacity 0.5s ease;
+}
+
+#welcomePage {
+    position: fixed;
+    z-index: 1000;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(128, 0, 128, 0.15);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    box-shadow: 0 0 40px rgba(168, 85, 247, 0.2), inset 0 0 40px rgba(168, 85, 247, 0.05);
+    height: 500px;
+    width: 570px;
+    text-align: center;
+    border-radius: 24px;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+#welcomeText {
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+
+#welcomeText h2:first-child {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #fff 0%, #a855f7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+
+#welcomeText h2:last-child {
+    font-size: 1rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+#inputInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+#inputInfo label {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.6);
+    text-transform: uppercase;
+}
+
+#inputInfo input {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(168, 85, 247, 0.4);
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: white;
+    width: 70%;
+    outline: none;
+    font-size: 1rem;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+#inputInfo input:focus {
+    border-color: rgba(168, 85, 247, 0.9);
+    box-shadow: 0 0 12px rgba(168, 85, 247, 0.4);
+}
+
+#welcBtn {
+    margin-top: 6px;
+    padding: 10px 30px;
+    border: 1px solid rgba(168, 85, 247, 0.6);
+    border-radius: 10px;
+    background: rgba(168, 85, 247, 0.2);
+    color: white;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+#welcBtn:hover {
+    background: rgba(168, 85, 247, 0.5);
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+    transform: translateY(-2px);
+}
+
+.container {
+    width: 80%;
+    min-height: 100vh;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    background: transparent;
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    transition: background 0.4s ease, backdrop-filter 0.4s ease;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-radius: 5px;
+}
+
+#header.scrolled {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#homeLogo a img {
+    width: 100px;
+    height: auto;
+    margin-left: 30px;
+    filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.6));
+    transition: filter 0.3s ease;
+}
+
+#homeLogo a img:hover {
+    filter: drop-shadow(0 0 16px rgba(168, 85, 247, 0.9));
+}
+
+#navbar {
+    display: flex;
+}
+
+#navbar h2 {
+    margin-left: 10px;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+
+#navbar h2:hover {
+    transform: scale(1.05) translateY(-5px);
+}
+
+#start {
+    margin-right: 30px;
+    transition: transform 0.3s ease;
+}
+
+#start:hover{
+    transform: scale(1.05) translateY(-5px);
+}
